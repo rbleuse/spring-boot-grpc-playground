@@ -9,8 +9,8 @@ updates:
     groups:
       kotlin:
         patterns:
-          - "org.jetbrains.kotlin.jvm"
-          - "org.jetbrains.kotlin.plugin.spring"
+          - "jvm"
+          - "plugin.spring"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
